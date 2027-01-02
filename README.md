@@ -20,8 +20,10 @@ Build strong problem-solving skills 🧠 and prepare for coding interviews 🎯
 | 🔗 Linked Lists | ✅ |
 | 🔄 Recursion | ✅ |
 | 📚 Stacks & Queues | ✅ |
-| 🌳 Trees | 🚧 |
-| 🕸️ Graphs | ⏳ |
+| 🌳 Binary Trees | ✅ |
+| 🕸️ Graphs | 🚧 |
+| 🌳 Binary Search Trees | ⏳ |
+| 🌳 Heap | ⏳ |
 | 🧮 Dynamic Programming | ⏳ |
 
 ✅ Done | 🚧 In progress | ⏳ Upcoming
