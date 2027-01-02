@@ -5,21 +5,17 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def rightSideView(self, root: TreeNode | None) -> list[int]:
-        if not root:
-            return []
+    def dfs(self, node, depth, result):
+        if not node:
+            return
+
+        if depth == len(result):
+            result.append(node.val)
+
+        self.dfs(node.right, depth + 1, result)
+        self.dfs(node.left, depth + 1, result)
+
+    def rightSideView(self, root: Optional[TreeNode]) -> List[int]:
         result = []
-        queue = deque([root])
-
-        while queue:
-            level_size = len(queue)
-            for i in range(level_size):
-                node = queue.popleft()
-                if i == level_size - 1:
-                    result.append(node.val)
-                if node.left:
-                    queue.append(node.left)
-                if node.right:
-                    queue.append(node.right)
-
+        self.dfs(root, 0, result)
         return result
